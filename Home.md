@@ -1,9 +1,9 @@
 Welcome to the DOBOT-Magician wiki!
 
-### Ziele:
+# Ziele:
 
-# 1. Förderband zum laufen bringen.
+### 1. Förderband zum laufen bringen.
 
-# 2. Farbe Sortierung einbauen.
+### 2. Farbe Sortierung einbauen.
 
-# 3. Eine Wiederholung 🔁 des Ablaufes einbauen.
+### 3. Eine Wiederholung 🔁 des Ablaufes einbauen.
