@@ -2,6 +2,6 @@
 
 # Blau= 1
 
-# Grün= 2
+# Grün=2
 
 # Rot= 3
